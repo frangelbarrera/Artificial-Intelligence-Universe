@@ -488,6 +488,7 @@ The entries above should be read as a dated editorial snapshot rather than a sin
 - **[Figma AI](https://figma.com/ai)**: Native AI features within Figma for automated design tasks, content generation, and design-to-code workflows.
 - **[TeleportHQ](https://teleporthq.io/)**: AI-powered front-end design platform generating production-ready code from visual designs.
 - **[Freepik](https://www.freepik.com/)**: Design platform with AI image generation, background removal, and mockup tools.
+- **[Kite](https://kite.new/)**: Agent-first design tool where Claude, ChatGPT, Cursor or Codex connect through a hosted MCP server and draw real, editable UI layers on the same canvas your team edits; copy frames to Figma or as HTML, React or Tailwind.
 
 ### Documentation Tools
 - **[Trelent](https://trelent.net/)**: AI-powered tool for generating code documentation and comments.
