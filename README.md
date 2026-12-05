@@ -53,6 +53,80 @@ This is a dated editorial snapshot, not a leaderboard. Provider-reported benchma
 [11]: https://docs.mistral.ai/models/mistral-large-4-0/ "Mistral — Mistral Large 4 model documentation"
 [12]: https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html "AWS — Amazon Ergo-1.0 model card"
 [13]: https://www.minimax.io/blog/m4 "MiniMax — M4 release"
+
+##  Quick Navigation Index
+
+> **Click any button below to jump directly to that section**
+
+###  Core Sections
+[<kbd>🌐 AI Directories & Resources</kbd>](#ai-directories--resources) &nbsp;
+[<kbd>🛠️ Development & Coding Tools</kbd>](#️-development--coding-tools) &nbsp;
+[<kbd>✍️ Text & Writing Tools</kbd>](#text--writing-tools) &nbsp;
+[<kbd>🎨 Image & Design Tools</kbd>](#image--design-tools) &nbsp;
+[<kbd>🎵 Audio & Video Tools</kbd>](#audio--video-tools) &nbsp;
+[<kbd>🎯 Industry-Specific Tools</kbd>](#industry-specific-tools) &nbsp;
+[<kbd>🧠 Models & Agents</kbd>](#models--agents) &nbsp;
+[<kbd>🚀 Frontiers & Vanguard</kbd>](#frontiers--vanguard)
+
+###  Development & Coding Subsections
+[<kbd>🔍 Code Review & Refactoring</kbd>](#code-review--refactoring) &nbsp;
+[<kbd>🧪 Testing & QA Tools</kbd>](#testing--qa-tools) &nbsp;
+[<kbd>🔒 Security & Compliance</kbd>](#security--compliance) &nbsp;
+[<kbd>🛡️ AI Security Tools</kbd>](#ai-security-tools) &nbsp;
+[<kbd>🏗️ App Builders & Generators</kbd>](#app-builders--generators) &nbsp;
+[<kbd>🎨 UI Generators</kbd>](#ui-generators) &nbsp;
+[<kbd>📚 Documentation Tools</kbd>](#documentation-tools) &nbsp;
+[<kbd>💻 ChatGPT in Your Editor</kbd>](#chatgpt-in-your-editor) &nbsp;
+[<kbd>📱 Mobile Development</kbd>](#mobile-development) &nbsp;
+[<kbd>🗄️ Database & API Tools</kbd>](#database--api-tools) &nbsp;
+[<kbd>🤖 MLOps & Specialized Tools</kbd>](#mlops--specialized-tools) &nbsp;
+[<kbd>🔧 MCP Server/Tools</kbd>](#mcp-servertools)
+
+###  Text & Writing Subsections
+[<kbd>🤖 Chatbots & Conversational AI</kbd>](#chatbots--conversational-ai) &nbsp;
+[<kbd>🔎 Search & Research Tools</kbd>](#search--research-tools) &nbsp;
+[<kbd>🏠 Local Search Engines</kbd>](#local-search-engines) &nbsp;
+[<kbd>✍️ Writing Assistants</kbd>](#writing-assistants) &nbsp;
+[<kbd>🔗 ChatGPT Extensions</kbd>](#chatgpt-extensions) &nbsp;
+[<kbd>⚡ Productivity Tools</kbd>](#productivity-tools) &nbsp;
+[<kbd>📅 Meeting Assistants</kbd>](#meeting-assistants) &nbsp;
+[<kbd>🎓 Academic & Research Tools</kbd>](#academic--research-tools) &nbsp;
+[<kbd>💬 Customer Support</kbd>](#customer-support) &nbsp;
+[<kbd>📝 Other Text Generators</kbd>](#other-text-generators) &nbsp;
+[<kbd>👨‍💻 Developer Tools</kbd>](#developer-tools)
+
+###  Image & Design Subsections
+[<kbd>🖼️ Image Editing & Enhancement</kbd>](#image-editing--enhancement) &nbsp;
+[<kbd>🎨 Graphic Design Tools</kbd>](#graphic-design-tools) &nbsp;
+[<kbd>🖼️ Image Libraries</kbd>](#image-libraries) &nbsp;
+[<kbd>📚 Model Libraries</kbd>](#model-libraries) &nbsp;
+[<kbd>🎭 Stable Diffusion Resources</kbd>](#stable-diffusion-resources)
+
+###  Audio & Video Subsections
+[<kbd>🎤 Voice Cloning & Synthesis</kbd>](#voice-cloning--synthesis) &nbsp;
+[<kbd>🎬 Video Creation & Editing</kbd>](#video-creation--editing) &nbsp;
+[<kbd>🎭 Animation</kbd>](#animation)
+
+###  Industry-Specific Subsections
+[<kbd>🛒 E-commerce & Retail</kbd>](#e-commerce--retail) &nbsp;
+[<kbd>👥 Human Resources</kbd>](#human-resources) &nbsp;
+[<kbd>📰 Journalism & Content</kbd>](#journalism--content) &nbsp;
+[<kbd>🏥 Healthcare & Wellness</kbd>](#healthcare--wellness) &nbsp;
+[<kbd>📚 Education & Learning</kbd>](#education--learning)
+
+###  Models & Agents Subsections
+[<kbd>📖 Open Source Models</kbd>](#open-source-models) &nbsp;
+[<kbd>🤖 AI Agents & Frameworks</kbd>](#ai-agents--frameworks) &nbsp;
+[<kbd>📊 Agent Evaluation & Observability</kbd>](#agent-evaluation--observability) &nbsp;
+[<kbd>🏠 Local & Private AI</kbd>](#local--private-ai)
+
+###  Frontiers & Vanguard Subsections
+[<kbd>🤖 Robotics & Hardware</kbd>](#robotics--hardware) &nbsp;
+[<kbd>⚖️ Legal & Governance</kbd>](#legal--governance) &nbsp;
+[<kbd>🚀 Space & Exploration</kbd>](#space--exploration) &nbsp;
+[<kbd>🏗️ Architecture & 3D</kbd>](#architecture--3d) &nbsp;
+[<kbd>🌱 Sustainability</kbd>](#sustainability)
+
 ---
 
 ##  Descriptive Table of Contents
