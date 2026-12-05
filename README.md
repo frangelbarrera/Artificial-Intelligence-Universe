@@ -459,6 +459,7 @@ This is a dated editorial snapshot, not a leaderboard. Provider-reported benchma
 - **[HackerOne Code](https://www.hackerone.com/product/code)**: Code security with context-aware vulnerability detection and triage.
 - **[Endor Labs AI Code Security](https://www.endorlabs.com/ai-code-security-review)**: AI-driven code review platform that analyzes every pull request for security risks, architectural changes, and business.
 - **[Code Intelligence CI Fuzz](https://www.code-intelligence.com/)**: Automated fuzzing for C/C++ and other languages to find reliability defects.
+- **[Iris Cyber Probe](https://huggingface.co/reflection/Iris-Cyber-Probe)**: Apache-2.0 activation probe that scores harmful cyber assistance in Beam 1.0 inference.
 
 ### App Builders & Generators
 - **[Mage](https://usemage.ai/)**: AI-powered tool for generating full-stack applications from prompts.
@@ -537,6 +538,8 @@ This is a dated editorial snapshot, not a leaderboard. Provider-reported benchma
 - **[Gradio](https://gradio.app/)**: AI tool for rapidly creating machine learning model demos and interactive interfaces.
 - **[Streamlit](https://streamlit.io/)**: Framework for building AI/ML data applications with minimal code and AI-powered features.
 - **[Observable](https://observablehq.com/)**: Data visualization platform with AI-enhanced analysis and interactive notebook capabilities.
+- **[Hugging Face Hub](https://huggingface.co)**: Platform for hosting and sharing AI models, datasets, Spaces and community resources.
+- **[Hugging Face Inference Providers](https://huggingface.co/docs/hub/en/models-inference)**: Unified serverless API for running Hub models through inference providers.
 
 ### MCP Server/Tools
 - **[MCP Inspector](https://github.com/modelcontextprotocol/inspector)**: Official visual, CLI, and TUI tool for inspecting Model Context Protocol servers.
@@ -551,6 +554,7 @@ This is a dated editorial snapshot, not a leaderboard. Provider-reported benchma
 - **[RunAPI MCP Server](https://github.com/runapi-ai/mcp)**: MCP server for running image, video, music/audio, and other model API jobs through RunAPI.
 - **[HACK THE MIRROR](https://github.com/frangelbarrera/HACK-THE-MIRROR)**: Operator-controlled defensive MCP for bounded IT, IoT and OT/ICS security assessment (Alpha).
 - **[Apify Web Intelligence MCP Servers](https://craftcamp1.github.io/apify-mcp-servers)**: Community-built Apify MCP servers for jobs, domain intelligence, Shopify, SEO, and app-store research.
+- **[Hugging Face MCP Server](https://huggingface.co/docs/hub/agents-mcp)**: Official MCP server for Hub search, documentation, jobs and community Space tools.
 
 ##  Text & Writing Tools
 
@@ -952,7 +956,10 @@ This is a dated editorial snapshot, not a leaderboard. Provider-reported benchma
 - **[Inkling 2 Mini](https://huggingface.co/thinkingmachines/Inkling-2-Mini)**: 26.4B multimodal model for text and image input; Apache-2.0 weights.
 - **[Kimi K3.1 Pro](https://huggingface.co/moonshotai/Kimi-K3.1-Pro)**: 2.8T multimodal MoE with 104B active parameters and a 1M context; custom Kimi license.
 - **[Llama 4](https://llama.meta.com)**: Meta open-weight model family released under the Llama Community License.
+- **[LTX-2.5](https://huggingface.co/Lightricks/LTX-2.5)**: Gated open-weight video and audio model under the LTX-2.x Community License.
+- **[MiniCPM5-15B-A2.5B](https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B)**: Apache-2.0 MoE for local agents, tool use and long-context tasks; 2.5B active parameters.
 - **[Mistral Large 4](https://docs.mistral.ai/models/mistral-large-4-0/)**: Open-weight multimodal MoE released under the Mistral Ecosystem Open Weight License.
+- **[Mistral Multimodal Embed 1B](https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B)**: Apache-2.0 embedder for images, video and multilingual text, embedding each input separately.
 - **[Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B)**: 27B multimodal model with Apache-2.0 weights.
 - **[Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)**: 35B multimodal MoE with 3B active parameters, 1M context and Apache-2.0 weights.
 
@@ -964,6 +971,7 @@ This is a dated editorial snapshot, not a leaderboard. Provider-reported benchma
 - **[AutoGPT](https://agpt.co)**: One of the first and most powerful open-source autonomous agents.
 - **[SuperAGI](https://superagi.com)**: Infrastructure to build, manage, and deploy AI agents.
 - **[Hermes](https://buildwithhermes.com)**: Operating platform for AI voice agencies with white-label client workspaces, CRM, and campaign orchestration.
+- **[Hugging Face Agent Skills](https://huggingface.co/docs/hub/agents-skills)**: Curated skills for Hub operations, datasets, model training, evaluation and experiment tracking.
 - **[n8n AI](https://n8n.io)**: Workflow automation with native AI nodes.
 - **[Dify](https://dify.ai)**: LLM App Development platform to easily create agents and RAG.
 - **[Manus](https://manus.im)**: The "Action Engine". A general agent capable of executing complex tasks, navigating, and automating complete workflows.
