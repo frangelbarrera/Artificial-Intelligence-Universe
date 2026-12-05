@@ -456,16 +456,21 @@ This is a dated editorial snapshot, not a leaderboard. Provider-reported benchma
 - **[JFrog Xray](https://jfrog.com/xray)**: AI-driven security and compliance scanning for DevOps pipelines and artifact repositories.
 
 ### AI Security Tools
-- **[Snyk Code AI](https://snyk.io/product/snyk-code)**: AI-assisted static analysis for source-code vulnerabilities and insecure patterns.
-- **[Snyk API & Web](https://snyk.io/product/api-security)**: Dynamic Application Security Testing (DAST) tool for discovering and testing the security of running APIs and web.
-- **Snyk DeepCode AI**: The AI engine that powers Snyk Code and other Snyk security tools, providing advanced vulnerability detection, autofix, and risk prioritization. (Not a standalone product)
-- **[GitGuardian AI](https://www.gitguardian.com/)**: AI-based tool that monitors codebases for leaked secrets, API keys, credentials, and sensitive information across both.
-- **[Bearer CLI](https://github.com/Bearer/bearer)**: Open-source AI tool for static security analysis, specializing in detecting sensitive data exposure and ensuring.
-- **[HackerOne Code](https://www.hackerone.com/product/code)**: Code security with context-aware vulnerability detection and triage.
-- **[Endor Labs AI Code Security](https://www.endorlabs.com/ai-code-security-review)**: AI-driven code review platform that analyzes every pull request for security risks, architectural changes, and business.
+- **[Bearer CLI](https://github.com/Bearer/bearer)**: Static analysis tool for identifying sensitive-data exposure and security risks in source code.
+- **[Check Point AI Agent Security](https://docs.lakera.ai/docs/agent-security)**: Runtime guardrails for prompt attacks, data leakage and off-policy agent actions via the Guard API.
 - **[Code Intelligence CI Fuzz](https://www.code-intelligence.com/)**: Automated fuzzing for C/C++ and other languages to find reliability defects.
+- **[Endor Labs AI Code Security](https://www.endorlabs.com/ai-code-security-review)**: Reviews pull requests for security risks, architectural changes and business logic issues.
+- **[GitGuardian AI](https://www.gitguardian.com/)**: Monitors repositories and developer workflows for exposed secrets, credentials and sensitive data.
+- **[Granite Guardian 3.3 8B](https://huggingface.co/ibm-granite/granite-guardian-3.3-8b)**: Apache-2.0 judge model for prompt, response, tool-call and RAG safety checks.
+- **[HackerOne Code](https://www.hackerone.com/product/code)**: Code security with context-aware vulnerability detection and triage.
 - **[Iris Cyber Probe](https://huggingface.co/reflection/Iris-Cyber-Probe)**: Apache-2.0 activation probe that scores harmful cyber assistance in Beam 1.0 inference.
-
+- **[Llama Prompt Guard 2](https://huggingface.co/meta-llama/Llama-Prompt-Guard-2-86M)**: Classifier for prompt injection and jailbreak attempts, available in 86M and 22M variants.
+- **[Nemotron 3.5 Content Safety](https://huggingface.co/nvidia/Nemotron-3.5-Content-Safety)**: Multilingual text-and-image classifier for screening prompts and model responses against safety policies.
+- **[NVIDIA NeMo Guardrails](https://github.com/NVIDIA-NeMo/Guardrails)**: Open-source guardrails for LLM and agent apps, including tool-call and tool-result validation.
+- **[NVIDIA OpenShell](https://github.com/ai-openshell/openshell)**: Sandboxed agent runtime enforcing filesystem, process, network and credential policies.
+- **[Snyk API & Web](https://snyk.io/product/api-security)**: DAST tool for finding security issues in running APIs and web applications.
+- **[Snyk Code AI](https://snyk.io/product/snyk-code)**: AI-assisted static analysis for source-code vulnerabilities and insecure patterns.
+- **Snyk DeepCode AI**: Snyk's AI engine for vulnerability detection, code autofix and risk prioritization; not a standalone product.
 ### App Builders & Generators
 - **[Mage](https://usemage.ai/)**: AI-powered tool for generating full-stack applications from prompts.
 - **[SoftGen](https://softgen.ai/)**: AI platform for rapid application development and prototyping.
