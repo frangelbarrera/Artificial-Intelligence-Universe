@@ -17,104 +17,42 @@ A curated directory of AI tools, agents, large language models, MCP servers, and
 
 ---
 
-## Frontier model snapshot — sources verified 2026-10-22
+## Frontier model snapshot — sources verified 2026-12-04
 
-Selected current models, not a universal ranking. Frontier status depends on the capability, benchmark, modality, availability and evaluation date. Model pricing, context limits, safety conditions and access can change quickly; follow each primary source for current details.
+Selected frontier and high-end models, not a universal ranking. Frontier status depends on the task, modality, tool harness, benchmark and cost. Availability distinguishes broadly usable services from vetted access and model-weight releases; check each primary source for current model IDs, limits and regional access.
 
 | Model | Provider | Current signal | Availability | Primary source |
 |---|---|---|---|---|
-| GPT-6 Astra | OpenAI | OpenAI's highest-capability model for the most demanding reasoning, coding, scientific and agentic workloads. | API and selected OpenAI products | [OpenAI model comparison][1] |
-| Claude Opus 5.5 | Anthropic | Frontier model for agentic coding, computer use and knowledge work, with a focus on long-horizon tasks and safety. | Claude Platform, AWS, Google Cloud and Microsoft Azure | [Anthropic announcement][2] |
-| Gemini 4 Argon | Google DeepMind | Frontier model for complex coding, enterprise knowledge work, multimodal analysis and cybersecurity defense; reports a 1M-token output limit. | Phased access, initially trusted defenders and selected testers | [Announcement][3] [Model card][4] |
-| GPT-6.1 Sol | OpenAI | Near-Astra performance on several coding, computer-use and professional-work evaluations at substantially lower cost. | API, ChatGPT Work and Codex; availability varies by product | [OpenAI announcement][5] |
-| Kimi K3 | Moonshot AI | Flagship multimodal model for long-horizon coding and knowledge work with a 1M-token context window. | Kimi API and supported Moonshot channels | [Moonshot documentation][6] |
+| GPT-6.2 Astra / Sol | OpenAI | Astra targets the hardest reasoning, coding and professional workflows; Sol balances capability with speed and lower cost. | ChatGPT Work, Codex and API | [Release][1] |
+| Claude Fable 5.2 / Mythos 5.2 | Anthropic | Same underlying model for demanding coding, research and engineering; Fable is broadly available with safeguards, while Mythos is reserved for approved cyber and life-sciences work. | Fable: Claude and API; Mythos: vetted organisations | [Announcement][2] |
+| Gemini 4 Carbon / Neon | Google DeepMind | Carbon targets the hardest long-horizon agentic and scientific work; Neon balances advanced reasoning, coding and efficiency. | Gemini app, AI Studio/API and Google Cloud; access varies | [Carbon][3] [Neon card][4] |
+| Muse Wonder / Wonder Full | Meta | Frontier agentic models for personal and professional tasks, including coding, long-running execution and advanced computer use. | Meta Model API and Muse Code | [Model overview][5] |
+| Grok 4.7 | xAI | High-end model for long-running coding and knowledge work, with stronger self-verification and task persistence. | Grok and xAI API | [Release][6] |
+| Kimi K3.1 Pro | Moonshot AI | Open-weight 3T-class model with a 1M-token context window, built for long-horizon coding, 3D creation, financial research and agentic work. | Kimi apps, Work, Code, API and model weights | [Announcement][7] |
+| Qwen4-Max / Qwen4-35B-A3B | Alibaba | Hosted multimodal flagship alongside a new open-weight multimodal MoE release published on December 4. | Max: Model Studio; 35B-A3B: Hugging Face and ModelScope | [Qwen4 release][8] |
+| GLM-5.4 | Z.ai | Latest flagship, built on a Loop Transformer architecture for deeper reasoning, generalized coding and multimodal workflows; supports 1M context. | API and GLM Coding Plan | [Model documentation][9] |
+| DeepSeek-V4.1-Flash-1017 | DeepSeek | Latest V4.1 Flash revision, with native multimodal vision and improved coding, agent and tool-use efficiency. | DeepSeek app/web and API (`deepseek-flash`) | [Changelog][10] |
+| Mistral Large 4 | Mistral | GA open-weight multimodal MoE for reasoning, agentic coding and enterprise work, with 1M context and 52B active parameters. | Open weights and Mistral API | [Model documentation][11] |
+| Amazon Ergo-1.0 | Amazon | Open-weight text model for agentic coding and complex professional work, with a 1M-token context window. | Amazon Bedrock and Hugging Face weights | [Model card][12] |
+| MiniMax M4 | MiniMax | New native multimodal model for coding, computer use, science and 3D work, with 1M context and 66B active parameters. | MiniMax API and MiniMax Code; weights pending | [Release][13] |
 
-The entries above should be read as a dated editorial snapshot rather than a single leaderboard. Provider-reported benchmark results are not directly comparable when prompts, harnesses, sampling settings, tools or evaluation dates differ. For cross-provider comparisons, use independent methodology and keep evidence and cost attached to each result; [BenchLM's frontier index][7] is one reference point, not a definitive ranking.
+This is a dated editorial snapshot, not a leaderboard. Provider-reported benchmark results are not directly comparable when prompts, harnesses, sampling settings, tools or evaluation dates differ. For selection decisions, prefer reproducible evaluations on your own workload and keep latency, cost, access conditions and safety constraints attached to each result.
 
 ### References
 
-[1]: https://openai.com/index/introducing-gpt-6-1-sol/ "OpenAI — GPT-6.1 Sol and GPT-6 Astra comparison"
-[2]: https://www.anthropic.com/claude-opus-5-5 "Anthropic — Introducing Claude Opus 5.5"
-[3]: https://deepmind.google/blog/gemini-4-argon-our-next-era-of-frontier-intelligence/ "Google DeepMind — Gemini 4 Argon"
-[4]: https://deepmind.google/models/model-cards/gemini-4-argon/ "Google DeepMind — Gemini 4 Argon model card"
-[5]: https://openai.com/index/introducing-gpt-6-1-sol/ "OpenAI — Introducing GPT-6.1 Sol"
-[6]: https://platform.moonshot.ai/docs/guide/kimi-k3-quickstart "Moonshot AI — Kimi K3 quickstart"
-[7]: https://benchlm.ai/frontier-ai-models "BenchLM — Frontier AI Models index"
----
-
-##  Quick Navigation Index
-
-> **Click any button below to jump directly to that section**
-
-###  Core Sections
-[<kbd>🌐 AI Directories & Resources</kbd>](#ai-directories--resources) &nbsp;
-[<kbd>🛠️ Development & Coding Tools</kbd>](#️-development--coding-tools) &nbsp;
-[<kbd>✍️ Text & Writing Tools</kbd>](#text--writing-tools) &nbsp;
-[<kbd>🎨 Image & Design Tools</kbd>](#image--design-tools) &nbsp;
-[<kbd>🎵 Audio & Video Tools</kbd>](#audio--video-tools) &nbsp;
-[<kbd>🎯 Industry-Specific Tools</kbd>](#industry-specific-tools) &nbsp;
-[<kbd>🧠 Models & Agents</kbd>](#models--agents) &nbsp;
-[<kbd>🚀 Frontiers & Vanguard</kbd>](#frontiers--vanguard)
-
-###  Development & Coding Subsections
-[<kbd>🔍 Code Review & Refactoring</kbd>](#code-review--refactoring) &nbsp;
-[<kbd>🧪 Testing & QA Tools</kbd>](#testing--qa-tools) &nbsp;
-[<kbd>🔒 Security & Compliance</kbd>](#security--compliance) &nbsp;
-[<kbd>🛡️ AI Security Tools</kbd>](#ai-security-tools) &nbsp;
-[<kbd>🏗️ App Builders & Generators</kbd>](#app-builders--generators) &nbsp;
-[<kbd>🎨 UI Generators</kbd>](#ui-generators) &nbsp;
-[<kbd>📚 Documentation Tools</kbd>](#documentation-tools) &nbsp;
-[<kbd>💻 ChatGPT in Your Editor</kbd>](#chatgpt-in-your-editor) &nbsp;
-[<kbd>📱 Mobile Development</kbd>](#mobile-development) &nbsp;
-[<kbd>🗄️ Database & API Tools</kbd>](#database--api-tools) &nbsp;
-[<kbd>🤖 MLOps & Specialized Tools</kbd>](#mlops--specialized-tools) &nbsp;
-[<kbd>🔧 MCP Server/Tools</kbd>](#mcp-servertools)
-
-###  Text & Writing Subsections
-[<kbd>🤖 Chatbots & Conversational AI</kbd>](#chatbots--conversational-ai) &nbsp;
-[<kbd>🔎 Search & Research Tools</kbd>](#search--research-tools) &nbsp;
-[<kbd>🏠 Local Search Engines</kbd>](#local-search-engines) &nbsp;
-[<kbd>✍️ Writing Assistants</kbd>](#writing-assistants) &nbsp;
-[<kbd>🔗 ChatGPT Extensions</kbd>](#chatgpt-extensions) &nbsp;
-[<kbd>⚡ Productivity Tools</kbd>](#productivity-tools) &nbsp;
-[<kbd>📅 Meeting Assistants</kbd>](#meeting-assistants) &nbsp;
-[<kbd>🎓 Academic & Research Tools</kbd>](#academic--research-tools) &nbsp;
-[<kbd>💬 Customer Support</kbd>](#customer-support) &nbsp;
-[<kbd>📝 Other Text Generators</kbd>](#other-text-generators) &nbsp;
-[<kbd>👨‍💻 Developer Tools</kbd>](#developer-tools)
-
-###  Image & Design Subsections
-[<kbd>🖼️ Image Editing & Enhancement</kbd>](#image-editing--enhancement) &nbsp;
-[<kbd>🎨 Graphic Design Tools</kbd>](#graphic-design-tools) &nbsp;
-[<kbd>🖼️ Image Libraries</kbd>](#image-libraries) &nbsp;
-[<kbd>📚 Model Libraries</kbd>](#model-libraries) &nbsp;
-[<kbd>🎭 Stable Diffusion Resources</kbd>](#stable-diffusion-resources)
-
-###  Audio & Video Subsections
-[<kbd>🎤 Voice Cloning & Synthesis</kbd>](#voice-cloning--synthesis) &nbsp;
-[<kbd>🎬 Video Creation & Editing</kbd>](#video-creation--editing) &nbsp;
-[<kbd>🎭 Animation</kbd>](#animation)
-
-###  Industry-Specific Subsections
-[<kbd>🛒 E-commerce & Retail</kbd>](#e-commerce--retail) &nbsp;
-[<kbd>👥 Human Resources</kbd>](#human-resources) &nbsp;
-[<kbd>📰 Journalism & Content</kbd>](#journalism--content) &nbsp;
-[<kbd>🏥 Healthcare & Wellness</kbd>](#healthcare--wellness) &nbsp;
-[<kbd>📚 Education & Learning</kbd>](#education--learning)
-
-###  Models & Agents Subsections
-[<kbd>📖 Open Source Models</kbd>](#open-source-models) &nbsp;
-[<kbd>🤖 AI Agents & Frameworks</kbd>](#ai-agents--frameworks) &nbsp;
-[<kbd>📊 Agent Evaluation & Observability</kbd>](#agent-evaluation--observability) &nbsp;
-[<kbd>🏠 Local & Private AI</kbd>](#local--private-ai)
-
-###  Frontiers & Vanguard Subsections
-[<kbd>🤖 Robotics & Hardware</kbd>](#robotics--hardware) &nbsp;
-[<kbd>⚖️ Legal & Governance</kbd>](#legal--governance) &nbsp;
-[<kbd>🚀 Space & Exploration</kbd>](#space--exploration) &nbsp;
-[<kbd>🏗️ Architecture & 3D</kbd>](#architecture--3d) &nbsp;
-[<kbd>🌱 Sustainability</kbd>](#sustainability)
-
+[1]: https://openai.com/index/introducing-gpt-6-2-astra-sol/ "OpenAI — Introducing GPT-6.2 Astra and Sol"
+[2]: https://www.anthropic.com/claude-fable-and-mythos-5-2 "Anthropic — Claude Fable 5.2 and Mythos 5.2"
+[3]: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/ "Google — Gemini 4 Carbon"
+[4]: https://deepmind.google/models/model-cards/gemini-4-neon/ "Google DeepMind — Gemini 4 Neon model card"
+[5]: https://ai.meta.com/llama/ "Meta — AI developer model catalogue"
+[6]: https://x.ai/news/grok-4-7 "xAI — Introducing Grok 4.7"
+[7]: https://www.kimi.ai/blog/kimi-k3-1-pro "Moonshot AI — Introducing Kimi K3.1 Pro"
+[8]: https://github.com/QwenLM/Qwen4 "Qwen Team — Qwen4 models and December 4 release"
+[9]: https://docs.z.ai/guides/llm/glm-5.4 "Z.ai — GLM-5.4 model documentation"
+[10]: https://api-docs.deepseek.com/updates/ "DeepSeek — API changelog"
+[11]: https://docs.mistral.ai/models/mistral-large-4-0/ "Mistral — Mistral Large 4 model documentation"
+[12]: https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html "AWS — Amazon Ergo-1.0 model card"
+[13]: https://www.minimax.io/blog/m4 "MiniMax — M4 release"
 ---
 
 ##  Descriptive Table of Contents
