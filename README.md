@@ -500,7 +500,7 @@ This is a dated editorial snapshot, not a leaderboard. Provider-reported benchma
 - **[Figma AI](https://figma.com/ai)**: Native AI features within Figma for automated design tasks, content generation, and design-to-code workflows.
 - **[TeleportHQ](https://teleporthq.io/)**: AI-powered front-end design platform generating production-ready code from visual designs.
 - **[Freepik](https://www.freepik.com/)**: Design platform with AI image generation, background removal, and mockup tools.
-- **[Kite](https://kite.new/)**: Agent-first design tool where Claude, ChatGPT, Cursor or Codex connect through a hosted MCP server and draw real, editable UI layers on the same canvas your team edits; copy frames to Figma or as HTML, React or Tailwind.
+- **[Kite](https://kite.new)**: Shared canvas where AI agents create and edit UI designs through MCP.
 
 ### Documentation Tools
 - **[Trelent](https://trelent.net/)**: AI-powered tool for generating code documentation and comments.
@@ -662,7 +662,7 @@ This is a dated editorial snapshot, not a leaderboard. Provider-reported benchma
 - **[FARSITE](https://far.site/)**: AI-Powered Compliance Software for U.S. Government Contractors.
 - **[GOSH](https://gosh.app)**: Free AI Price Tracker - Track any price of any product at any store using AI.
 - **[BrainSoup](https://www.nurgo-software.com/products/brainsoup)**: Multi-agent & multi-LLM native client where AIs can remember, react to events, use tools, leverage local and external.
-- **[MindPal](https://mindpal.space)**: No-code platform where coaches, consultants and educators build AI agents and workflows from their own expertise.
+- **[MindPal](https://mindpal.space)**: No-code platform for building AI agents and multi-agent workflows from your own knowledge.
 - **[fabric](https://github.com/danielmiessler/fabric)**: Apply AI to everyday challenges in the comfort of your terminal. Help's to get better results with tried and tested.
 - **[Riffo](https://riffo.ai/)**: An AI-powered file management tool for bulk renaming and automatic folder organization.
 - **[SlidesWizard](https://slideswizard.io)**: Create Presentations 10x faster. Generate PowerPoint and Google Slides presentations about any topic with AI.
@@ -892,7 +892,7 @@ This is a dated editorial snapshot, not a leaderboard. Provider-reported benchma
 ##  Industry-Specific Tools
 
 ### Marketing & Sales
-- **[Google Ads Transparency MCP](https://github.com/GeminiGeorge22/google-ads-transparency-mcp)**: MCP server for competitor Google ads from the Google Ads Transparency Center: new, running and stopped.
+- **[Google Ads Transparency MCP](https://github.com/GeminiGeorge22/google-ads-transparency-mcp)**: MCP server for competitor ad research using Google's public Ads Transparency Center.
 - **[Jasper AI](https://www.jasper.ai/)**: AI-powered tool for generating marketing content like blogs, emails, and ad copy.
 - **[Mutiny](https://www.mutinyhq.com/)**: Personalization platform to improve website conversions using AI.
 - **[Clearbit](https://clearbit.com/)**: Lead enrichment and data intelligence platform.
