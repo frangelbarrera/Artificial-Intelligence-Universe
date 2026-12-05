@@ -128,6 +128,9 @@ This is a dated editorial snapshot, not a leaderboard. Provider-reported benchma
 [<kbd>🌱 Sustainability</kbd>](#sustainability)
 
 ---
+> **Other project by the maintainer**
+> - **[HACK THE MIRROR](https://github.com/frangelbarrera/HACK-THE-MIRROR):** Operator-controlled defensive MCP for IT, IoT and OT/ICS security assessment with NVD, CISA KEV and FIRST EPSS. **Alpha.**
+---
 
 ##  Descriptive Table of Contents
 
