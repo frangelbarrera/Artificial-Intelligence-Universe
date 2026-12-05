@@ -357,6 +357,11 @@ This is a dated editorial snapshot, not a leaderboard. Provider-reported benchma
 - **[Devin AI](https://devin.ai/)**: An autonomous AI software engineer that can plan, code, debug, and deploy projects end-to-end.
 - **[Qoder](https://qoder.com/)**: Agentic Coding Platform for Real Software Think Deeper. Build Better.
 - **[YYLO](https://github.com/yylo-dev/yylo)**: Command-line orchestrator for coding agents with typed task, validation, merge, and release-readiness boundaries.
+- **[Cline](https://github.com/cline/cline)**: Open-source coding agent for IDEs, terminal and desktop with human-approved tool use.
+- **[Claude Code](https://code.claude.com/docs/en/overview)**: Agentic coding tool for reading and editing codebases, running commands and verifying changes.
+- **[Codex CLI](https://github.com/openai/codex)**: Local terminal agent for inspecting, editing and running code with scriptable workflows.
+- **[Gemini CLI](https://github.com/google-gemini/gemini-cli)**: Open-source terminal agent for coding tasks and tool use with Gemini models.
+- **[OpenCode](https://github.com/anomalyco/opencode)**: Open-source coding agent for terminal, desktop and mobile with MCP and reusable skills.
 
 ### Code Completion & Autocompletion
 - **[GitHub Copilot](https://github.com/features/copilot)**: AI-driven code completion tool for real-time suggestions in IDEs.
@@ -970,7 +975,7 @@ This is a dated editorial snapshot, not a leaderboard. Provider-reported benchma
 - **[ARNES](https://github.com/frangelbarrera/ARNES)**: Open-source agent harness for auditable specialist workflows with budget controls and MCP support.
 - **[AutoGPT](https://agpt.co)**: One of the first and most powerful open-source autonomous agents.
 - **[SuperAGI](https://superagi.com)**: Infrastructure to build, manage, and deploy AI agents.
-- **[Hermes](https://buildwithhermes.com)**: Operating platform for AI voice agencies with white-label client workspaces, CRM, and campaign orchestration.
+- **[Hermes Agent](https://github.com/NousResearch/hermes-agent)**: Self-improving agent with persistent memory, skill creation, MCP and messaging integrations.
 - **[Hugging Face Agent Skills](https://huggingface.co/docs/hub/agents-skills)**: Curated skills for Hub operations, datasets, model training, evaluation and experiment tracking.
 - **[n8n AI](https://n8n.io)**: Workflow automation with native AI nodes.
 - **[Dify](https://dify.ai)**: LLM App Development platform to easily create agents and RAG.
@@ -978,6 +983,10 @@ This is a dated editorial snapshot, not a leaderboard. Provider-reported benchma
 - **[Genspark](https://genspark.ai)**: Agentic search engine that generates personalized result pages (Sparkpages) in real-time.
 - **[Perplexity](https://perplexity.ai)**: The pioneer in conversational search with cited sources and deep search.
 - **[SearchGPT](https://openai.com/search)**: OpenAI's bet to compete directly in the search engine market.
+- **[Agent Skills](https://agentskills.io)**: Open format for portable agent skills centered on SKILL.md files with optional resources.
+- **[Letta Code](https://github.com/letta-ai/letta-code)**: Stateful agent harness with persistent memory, self-improving skills and multi-agent workflows.
+- **[OpenClaw](https://github.com/openclaw/openclaw)**: Self-hosted assistant connecting chat platforms, tools and devices with local state and memory.
+- **[OpenHands Software Agent SDK](https://github.com/OpenHands/software-agent-sdk)**: Python, TypeScript and REST SDK for coding agents with local or sandboxed workspaces.
 
 ### Agent Evaluation & Observability
 - **[Langfuse](https://langfuse.com/)**: Open-source platform for tracing, evaluating, and monitoring LLM applications.
@@ -985,11 +994,13 @@ This is a dated editorial snapshot, not a leaderboard. Provider-reported benchma
 - **[Opik](https://www.comet.com/site/products/opik)**: Platform for evaluating, testing, and monitoring LLM applications.
 - **[Promptfoo](https://github.com/promptfoo/promptfoo)**: Open-source toolkit for evaluating and red-teaming LLM applications.
 - **[YYLO Benchmark](https://github.com/yylo-dev/yylo-benchmark)**: Open-source benchmark suite that evaluates coding-agent harnesses on typed tasks with blinded per-step judging.
+- **[Harbor](https://github.com/harbor-framework/harbor)**: Framework for benchmarking and optimizing agents on coding and terminal tasks in isolated environments.
 
 ### Local & Private AI
 - **[LM Studio](https://lmstudio.ai)**: Graphical interface to discover and run local models (GGUF).
 - **[vLLM](https://vllm.ai)**: High-performance library for serving LLMs with amazing memory efficiency.
 - **[Jan](https://jan.ai)**: Open source alternative to ChatGPT that works 100% offline on your computer.
+- **[Mem0](https://github.com/mem0ai/mem0)**: Open-source memory layer with SDKs and a self-hosted server for AI agents and applications.
 
 ##  Frontiers & Vanguard
 
