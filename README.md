@@ -552,6 +552,7 @@ This is a dated editorial snapshot, not a leaderboard. Provider-reported benchma
 - **[RunAPI MCP Server](https://github.com/runapi-ai/mcp)**: MCP server for running image, video, music/audio, and other model API jobs through RunAPI.
 - **[HACK THE MIRROR](https://github.com/frangelbarrera/HACK-THE-MIRROR)**: Defensive MCP for OT/ICS, enterprise and IoT vulnerability assessment, with Windows, Linux, macOS, Android and iOS intelligence plus live NVD lookups (415,000+ CVE records in NVD), CISA KEV and FIRST EPSS (Alpha).
 - **[Apify Web Intelligence MCP Servers](https://craftcamp1.github.io/apify-mcp-servers)**: Community-built Apify MCP servers for jobs, domain intelligence, Shopify, SEO, and app-store research.
+- **[CorpusIQ](https://docs.corpusiq.io/?utm_source=aiuniverse&utm_medium=listing)**: Remote MCP server for live business data - read-only, OAuth-authorized retrieval across Stripe, Shopify, QuickBooks, HubSpot and GA4 with source-cited answers.
 
 ##  Text & Writing Tools
 
