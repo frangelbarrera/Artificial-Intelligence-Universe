@@ -244,7 +244,7 @@ This is a dated editorial snapshot, not a leaderboard. Provider-reported benchma
 - **[Aixyz](https://www.aixyz.co)**: Discover 1,500+ AI tools with smart filters, comparisons, and curated collections.
 - **[AI Tools Saver](https://www.aitoolsaver.com/)**: Your Favorite AI Tools with Discounts
 - **[AIChief](https://aichief.com)**: #1 AI Tools Directory created exclusively for businesses, AI explorers, and curious minds alike!
-- **[AITrustList](https://aitrustlist.com)**: AI tools directory ranked by verified traffic and growth, 3,000+ tools across 200+ categories.
+- **[AITrustList](https://aitrustlist.com)**: AI tools directory with traffic and growth rankings based on Similarweb estimates and partner clickstream data.
 - **[Ask AI For It](https://askaiforit.com)**: AI Tools and SaaS Directory to boost your productivity at work and in life.
 
 ### Specialized Directories
@@ -548,7 +548,7 @@ This is a dated editorial snapshot, not a leaderboard. Provider-reported benchma
 - **[MCPServers.Net](https://mcpservers.net/)**: Comprehensive MCP server navigation platform, featuring official and community servers, tutorials, and resources.
 - **[RunAPI MCP Server](https://github.com/runapi-ai/mcp)**: MCP server for running image, video, music/audio, and other model API jobs through RunAPI.
 - **[HACK THE MIRROR](https://github.com/frangelbarrera/HACK-THE-MIRROR)**: Defensive MCP for OT/ICS, enterprise and IoT vulnerability assessment, with Windows, Linux, macOS, Android and iOS intelligence plus live NVD lookups (415,000+ CVE records in NVD), CISA KEV and FIRST EPSS (Alpha).
-- **[Apify Web Intelligence MCP Servers](https://craftcamp1.github.io/apify-mcp-servers)**: Hosted Streamable HTTP MCP servers on Apify for ATS jobs, domain tech enrichment, Shopify, SEO, and app store intel.
+- **[Apify Web Intelligence MCP Servers](https://craftcamp1.github.io/apify-mcp-servers)**: Community-built Apify MCP servers for jobs, domain intelligence, Shopify, SEO, and app-store research.
 
 ##  Text & Writing Tools
 
@@ -771,7 +771,7 @@ This is a dated editorial snapshot, not a leaderboard. Provider-reported benchma
 - **[Make-A-Scene](https://ai.facebook.com/blog/greater-creative-control-for-ai-image-generation)**: Meta research method for controllable multimodal text-to-image generation.
 - **[DragGAN](https://github.com/XingangPan/DragGAN)**: Drag Your GAN: Interactive Point-based Manipulation on the Generative Image Manifold.
 - **[Canva](https://www.canva.com/)**: Generate and Edit your Pictures with the help of AI.
-- **[MakeImg](https://makeimg.ai/)**: AI photo generator that turns a text prompt or reference photo into a new image, with 11 models and free daily credits.
+- **[MakeImg](https://makeimg.ai/)**: Web image generator for text prompts and reference photos, with model selection and in-workspace editing.
 
 ### Image Editing & Enhancement
 - **[Craiyon](https://www.craiyon.com/)**: Craiyon, formerly DALL-E mini, is an AI model that can draw images from any text prompt.
@@ -884,7 +884,7 @@ This is a dated editorial snapshot, not a leaderboard. Provider-reported benchma
 - **[klingai](https://app.klingai.com/global)**: AI creative studio boasts AI image and video generation capabilities.
 - **[Sisif](https://sisif.ai/)**: AI Video Generator: Turn Text into Stunning Videos in Seconds.
 - **[Elai](https://elai.io/)**: Create AI videos from just text.
-- **[Seedance Now](https://seedancenow.com/)**: Multi-model text-to-video and image-to-video studio (Seedance 2.5, Kling 4.0, Wan 3.0), up to 30s at 1080p.
+- **[Seedance Now](https://seedancenow.com/)**: Multi-model studio for text-to-video and image-to-video generation with hosted model access.
 
 ### Animation
 - **[WonderDynamics](https://wonderdynamics.com/)**: An AI tool that automatically animates, lights and composes CG characters into a live-action scene.
