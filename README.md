@@ -546,6 +546,7 @@ This is a dated editorial snapshot, not a leaderboard. Provider-reported benchma
 - **[MCPServers.Net](https://mcpservers.net/)**: Comprehensive MCP server navigation platform, featuring official and community servers, tutorials, and resources.
 - **[RunAPI MCP Server](https://github.com/runapi-ai/mcp)**: MCP server for running image, video, music/audio, and other model API jobs through RunAPI.
 - **[HACK THE MIRROR](https://github.com/frangelbarrera/HACK-THE-MIRROR)**: Defensive MCP for OT/ICS, enterprise and IoT vulnerability assessment, with Windows, Linux, macOS, Android and iOS intelligence plus live NVD lookups (415,000+ CVE records in NVD), CISA KEV and FIRST EPSS (Alpha).
+- **[Apify Web Intelligence MCP Servers](https://craftcamp1.github.io/apify-mcp-servers)**: Hosted Streamable HTTP MCP servers on Apify for ATS jobs, domain tech enrichment, Shopify, SEO, and app store intel.
 
 ##  Text & Writing Tools
 
