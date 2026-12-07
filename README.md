@@ -565,6 +565,7 @@ This is a dated editorial snapshot, not a leaderboard. Provider-reported benchma
 - **[HACK THE MIRROR](https://github.com/frangelbarrera/HACK-THE-MIRROR)**: Operator-controlled defensive MCP for bounded IT, IoT and OT/ICS security assessment (Alpha).
 - **[Apify Web Intelligence MCP Servers](https://craftcamp1.github.io/apify-mcp-servers)**: Community-built Apify MCP servers for jobs, domain intelligence, Shopify, SEO, and app-store research.
 - **[Hugging Face MCP Server](https://huggingface.co/docs/hub/agents-mcp)**: Official MCP server for Hub search, documentation, jobs and community Space tools.
+- **[AlphaOSINT MCP Servers](https://github.com/johnisanerd/alphaosint-mcp-servers)**: Hosted remote MCP servers that give AI agents YouTube transcripts, Google Jobs, Scholar and AI Overview data.
 
 ##  Text & Writing Tools
 
