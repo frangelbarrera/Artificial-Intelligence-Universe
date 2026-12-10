@@ -888,6 +888,7 @@ This is a dated editorial snapshot, not a leaderboard. Provider-reported benchma
 - **[Sisif](https://sisif.ai/)**: AI Video Generator: Turn Text into Stunning Videos in Seconds.
 - **[Elai](https://elai.io/)**: Create AI videos from just text.
 - **[Seedance Now](https://seedancenow.com/)**: Multi-model studio for text-to-video and image-to-video generation with hosted model access.
+- **[ClipX AI](https://clipx.io/tools/video-highlights-generator)**: Turns long videos and streams into short vertical clips with captions; first export free.
 
 ### Animation
 - **[WonderDynamics](https://wonderdynamics.com/)**: An AI tool that automatically animates, lights and composes CG characters into a live-action scene.
