@@ -929,7 +929,6 @@ This is a dated editorial snapshot, not a leaderboard. Provider-reported benchma
 - **[Flair.ai](https://flair.ai)**: Generation of professional product photography in seconds.
 
 ### Human Resources
-- **[CareerBoom](https://careerboom.ai)**: AI career agent that finds jobs, tailors ATS resumes and cover letters, and applies with your approval. Hosted MCP server at https://mcp.careerboom.ai.
 - **[Juicebox](https://juicebox.ai)**: Talent search and AI-assisted recruitment.
 - **[Lattice](https://lattice.com)**: Performance management and organizational culture with predictive insights.
 - **[Leapsome](https://leapsome.com)**: Platform for employee development and continuous feedback.
