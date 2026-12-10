@@ -878,6 +878,7 @@ This is a dated editorial snapshot, not a leaderboard. Provider-reported benchma
 - **[Synthesia](https://www.synthesia.io/)**: Create videos from plain text in minutes.
 - **[Rephrase AI](https://www.rephrase.ai/)**: Rephrase's technology enables hyper-personalized video creation at scale that drive engagement and business.
 - **[Hour One](https://hourone.ai/)**: Turn text into video, featuring virtual presenters, automatically.
+- **[iArt](https://www.iart.ai)**: AI agent that creates motion graphics videos from text prompts and refines them through chat edits.
 - **[D-ID](https://www.d-id.com/)**: Create and interact with talking avatars at the touch of a button.
 - **[ShortVideoGen](https://shortgen.video/)**: Create short videos with audio using text prompts.
 - **[Clipwing](https://clipwing.pro/)**: A tool for cutting long videos into dozens of short clips.
