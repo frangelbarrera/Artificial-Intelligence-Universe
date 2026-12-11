@@ -71,3 +71,5 @@
 *.dll     binary
 *.so      binary
 *.dylib   binary
+README.md -text -eol
+docs/MAINTENANCE.md -text -eol

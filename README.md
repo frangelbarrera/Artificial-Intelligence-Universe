@@ -552,6 +552,7 @@ This is a dated editorial snapshot, not a leaderboard. Provider-reported benchma
 - **[Hugging Face Inference Providers](https://huggingface.co/docs/hub/en/models-inference)**: Unified serverless API for running Hub models through inference providers.
 
 ### MCP Server/Tools
+- **[AIDriveLab AI News MCP](https://github.com/aidrivelab/ai-news-mcp)**: Hosted AI industry news MCP with 8 read-only tools; no auth; endpoint https://ainews.pcfox.cn/api/mcp.
 - **[MCP Inspector](https://github.com/modelcontextprotocol/inspector)**: Official visual, CLI, and TUI tool for inspecting Model Context Protocol servers.
 - **[MCP Server Finder](https://www.mcpserverfinder.com/servers)**: Discover and browse a wide range of MCP servers.
 - **[MCP So](https://mcp.so/)**: Platform for MCP server resources and community.
