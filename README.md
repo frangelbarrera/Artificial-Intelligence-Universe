@@ -885,6 +885,7 @@ This is a dated editorial snapshot, not a leaderboard. Provider-reported benchma
 - **[Recast Studio](https://recast.studio)**: AI powered podcast marketing assistant.
 - **[Based AI](https://www.basedlabs.ai/)**: AI Intuitive Interface for Video creating.
 - **[klingai](https://app.klingai.com/global)**: AI creative studio boasts AI image and video generation capabilities.
+- **[Vidmoat](https://www.vidmoat.com)**: Hosted AI video editor: edit by chat, review on a real timeline, export MP4.
 - **[Sisif](https://sisif.ai/)**: AI Video Generator: Turn Text into Stunning Videos in Seconds.
 - **[Elai](https://elai.io/)**: Create AI videos from just text.
 - **[Seedance Now](https://seedancenow.com/)**: Multi-model studio for text-to-video and image-to-video generation with hosted model access.
