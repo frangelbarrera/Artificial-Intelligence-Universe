@@ -950,6 +950,7 @@ This is a dated editorial snapshot, not a leaderboard. Provider-reported benchma
 - **[Flourish Science](https://myflourish.ai)**: AI designed to improve daily wellness and happiness.
 - **[Calm (AI Features)](https://calm.com)**: Personalized meditation and sleep through recommendation algorithms.
 - **[Telo](https://blynkai.app/telo)**: AI wellness companion using Apple Health and calendar data for personal insights.
+- **[Health Vietnam](https://github.com/healthvietnam/healthvietnam.com)**: Evidence-based 15-language health directory, 41 clinical calculators, 5 SKILL.md skills, and zero-auth Remote MCP.
   
 ### Education & Learning
 - **[TeachBetter.ai](https://teachbetter.ai)**: Comprehensive platform for teachers with more than 20 AI educational tools.
