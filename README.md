@@ -920,6 +920,7 @@ This is a dated editorial snapshot, not a leaderboard. Provider-reported benchma
 - **[Buffer AI](https://buffer.com)**: Assistant for drafting and scheduling social media content.
 - **[Canva Magic Studio](https://canva.com)**: Complete AI-powered design suite.
 - **[InVideo AI](https://invideo.io)**: Create social media videos from a simple script.
+- **[SpokesX](https://www.spokesx.com)**: AI spokesperson and prompt-based video workspace with reusable actors, credit quotes, and pre-publish QA.
 - **[NotFair](https://notfair.co/)**: Hosted Google Ads MCP server connecting Claude and other AI agents to a Google Ads account; diagnose performance,.
 
 ### E-commerce & Retail
