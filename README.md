@@ -901,6 +901,7 @@ This is a dated editorial snapshot, not a leaderboard. Provider-reported benchma
 ### Marketing & Sales
 - **[Google Ads Transparency MCP](https://github.com/GeminiGeorge22/google-ads-transparency-mcp)**: MCP server for competitor ad research using Google's public Ads Transparency Center.
 - **[Jasper AI](https://www.jasper.ai/)**: AI-powered tool for generating marketing content like blogs, emails, and ad copy.
+- **[MaxGrowth AI Crawler Checker](https://maxgrowth.ai/en/research/ai-crawler-checker.html)**: Free no-login tool checking robots.txt and llms.txt access for 22 AI search and training crawlers.
 - **[Mutiny](https://www.mutinyhq.com/)**: Personalization platform to improve website conversions using AI.
 - **[Clearbit](https://clearbit.com/)**: Lead enrichment and data intelligence platform.
 - **[Seventh Sense](https://www.theseventhsense.com/)**: AI tool for email send time optimization.
