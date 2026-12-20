@@ -362,6 +362,7 @@ This is a dated editorial snapshot, not a leaderboard. Provider-reported benchma
 - **[Codex CLI](https://github.com/openai/codex)**: Local terminal agent for inspecting, editing and running code with scriptable workflows.
 - **[Gemini CLI](https://github.com/google-gemini/gemini-cli)**: Open-source terminal agent for coding tasks and tool use with Gemini models.
 - **[OpenCode](https://github.com/anomalyco/opencode)**: Open-source coding agent for terminal, desktop and mobile with MCP and reusable skills.
+- **[ReMynd](https://remyndai.com)**: macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ### Code Completion & Autocompletion
 - **[GitHub Copilot](https://github.com/features/copilot)**: AI-driven code completion tool for real-time suggestions in IDEs.
