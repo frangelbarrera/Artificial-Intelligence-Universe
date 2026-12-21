@@ -860,6 +860,7 @@ This is a dated editorial snapshot, not a leaderboard. Provider-reported benchma
 - **[TTS WebUI](https://github.com/rsxdalv/tts-generation-webui)**: Open Source generative AI App for voice and music, supporting 15+ TTS models.
 
 ### Music Generation
+- **[ACE Music API](https://platform.acedata.cloud/documents/acemusic-audios-integration)**: Generates songs from prompts or lyrics and returns a task ID for retrieving the tracks.
 - **[Splash Pro](https://www.splashpro.com)**: A versatile platform offering intuitive music creation tools for all skill levels.
 - **[Mubert](https://www.mubert.com)**: Real-time generative music tailored for different use cases.
 - **[Soundraw](https://soundraw.io)**: Allows users to customize music compositions based on mood and style.
