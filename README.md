@@ -128,7 +128,7 @@ This is a dated editorial snapshot, not a leaderboard. Provider-reported benchma
 
 ---
 > **Other project by the maintainer**
-> - **[HACK THE MIRROR](https://github.com/frangelbarrera/HACK-THE-MIRROR):** Operator-controlled defensive MCP for IT, IoT and OT/ICS security assessment with NVD, CISA KEV and FIRST EPSS. **Alpha.**
+> - **[Cyber Defense Skills](https://github.com/frangelbarrera/Cyber-Defense-Skills):** Operator-governed defensive cybersecurity assessment for authorized IT, cloud, IoT, and OT/ICS environments, with policy-enforced AI/MCP workflows. **Alpha.**
 ---
 
 ##  Descriptive Table of Contents
@@ -562,7 +562,7 @@ This is a dated editorial snapshot, not a leaderboard. Provider-reported benchma
 - **[PulseMCP Server Directory](https://www.pulsemcp.com/servers)**: Large, frequently updated directory of MCP servers, including trending, official, and community servers across many.
 - **[MCPServers.Net](https://mcpservers.net/)**: Comprehensive MCP server navigation platform, featuring official and community servers, tutorials, and resources.
 - **[RunAPI MCP Server](https://github.com/runapi-ai/mcp)**: MCP server for running image, video, music/audio, and other model API jobs through RunAPI.
-- **[HACK THE MIRROR](https://github.com/frangelbarrera/HACK-THE-MIRROR)**: Operator-controlled defensive MCP for bounded IT, IoT and OT/ICS security assessment (Alpha).
+- **[Cyber Defense Skills](https://github.com/frangelbarrera/Cyber-Defense-Skills)**: Operator-governed defensive cybersecurity assessment platform with policy-enforced MCP workflows for authorized IT, cloud, IoT, and OT/ICS environments (Alpha).
 - **[Apify Web Intelligence MCP Servers](https://craftcamp1.github.io/apify-mcp-servers)**: Community-built Apify MCP servers for jobs, domain intelligence, Shopify, SEO, and app-store research.
 - **[Hugging Face MCP Server](https://huggingface.co/docs/hub/agents-mcp)**: Official MCP server for Hub search, documentation, jobs and community Space tools.
 
