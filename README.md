@@ -565,6 +565,7 @@ This is a dated editorial snapshot, not a leaderboard. Provider-reported benchma
 - **[Cyber Defense Skills](https://github.com/frangelbarrera/Cyber-Defense-Skills)**: Operator-governed defensive cybersecurity assessment platform with policy-enforced MCP workflows for authorized IT, cloud, IoT, and OT/ICS environments (Alpha).
 - **[Apify Web Intelligence MCP Servers](https://craftcamp1.github.io/apify-mcp-servers)**: Community-built Apify MCP servers for jobs, domain intelligence, Shopify, SEO, and app-store research.
 - **[Hugging Face MCP Server](https://huggingface.co/docs/hub/agents-mcp)**: Official MCP server for Hub search, documentation, jobs and community Space tools.
+- **[MCP Config Guard](https://github.com/CraftCamp1/mcp-config-guard)**: Zero-dependency MIT CLI, GitHub Action (SARIF), and VS Code extension auditing MCP configs and agent rules.
 
 ##  Text & Writing Tools
 
