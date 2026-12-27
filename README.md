@@ -542,6 +542,7 @@ This is a dated editorial snapshot, not a leaderboard. Provider-reported benchma
 - **[Hasura](https://hasura.io/)**: GraphQL API platform with AI-powered query optimization and schema management.
 - **[OpenAI API](https://developers.openai.com/api/docs)**: API for building applications with OpenAI models and tools.
 - **[Retool AI](https://retool.com/ai)**: AI-powered internal tool builder with natural language interface for creating business applications.
+- **[CoderPlan](https://coderplan.ai/)**: Hosted relay covering 51 Claude and GPT family models with cache-optimized usage pricing for coding agents; credits at a fixed 1 CNY = 1 USD.
 
 ### MLOps & Specialized Tools
 - **[Weights & Biases](https://wandb.ai/)**: MLOps platform with AI model management, experiment tracking, and automated hyperparameter optimization.
