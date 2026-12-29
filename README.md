@@ -956,6 +956,7 @@ This is a dated editorial snapshot, not a leaderboard. Provider-reported benchma
 - **[360Learning](https://360learning.com)**: Collaborative learning platform that uses AI to personalize upskilling.
 - **[Cardify](https://blynkai.app/cardify)**: AI flashcard app that turns mistake questions into concept, weakness, and variant cards.
 - **[Khanmigo (Khan Academy)](https://khanacademy.org/khanmigo)**: Personalized AI tutor for students and assistant for teachers.
+- **[WowStudents](https://wowstudents.com)**: Free browser study platform with 100 university GPA, AP/IB, and grade calculators plus OpenStax study guides.
 
 ##  Models & Agents
 
